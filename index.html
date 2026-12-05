@@ -28,9 +28,9 @@
             <h1 class="title">Paramedic VR Simulator</h1>
             <div class="accent-line"></div>
             <p class="intro">
-                Walk into a real home, assess a real-looking patient,
+                Arrive by car, carry the kit into a real home, assess a real-looking patient,
                 hear the patient and family answer in their own voices, examine them with real kit
-                (stethoscope, monitor, 12-lead ECG and more), and get a debrief that explains what was there to find.
+                (stethoscope, monitor, 12-lead ECG and more), start treatment, and get a debrief that explains what was there to find.
                 Standalone on Meta Quest 3, no internet needed. Written by a paramedic.
             </p>
             <div class="hero-actions">
@@ -83,13 +83,12 @@
             <article class="card">
                 <img src="images/patient-floor.jpg" alt="An older woman lying on her side in the recovery position on the living-room rug in front of the sofa" loading="lazy">
                 <div class="card-content">
-                    <div class="card-number">POSITIONS · NEW</div>
+                    <div class="card-number">POSITIONS</div>
                     <h3>Found where they are</h3>
                     <p>Not every patient is sitting on the sofa: find them in the tripod
-                        position, slumped back against the sofa, on the floor on their back,
-                        front or side, in the recovery position, or standing and choking.
-                        Exposure goes down to underwear and never further. New this week,
-                        being tested now.</p>
+                        position, slumped back, on the edge of the bed, on the floor on their
+                        back, front or side, in the recovery position, or standing and choking.
+                        Exposure goes down to underwear and never further.</p>
                 </div>
             </article>
         </div>
@@ -144,14 +143,13 @@
                 <figcaption>A 12-lead printed from the patient's own rhythm: 25 mm/s, 10 mm/mV, no computer interpretation.</figcaption>
             </figure>
             <div>
-                <p class="lead" style="margin-bottom: 24px;">Everything you'd carry in, on the coffee table:</p>
+                <p class="lead" style="margin-bottom: 24px;">The assessment kit you carry in:</p>
                 <ul class="ticks">
                     <li>Stethoscope round your neck and a fob watch for counting</li>
                     <li>Patient monitor with zipped side pouches holding the sensors: SpO<sub>2</sub>, NIBP, ECG, capnography, with the cables running from the pouches</li>
                     <li>4-lead and 12-lead ECG, printed for you to interpret</li>
                     <li>An observations pouch: tympanic thermometer with probe covers, blood glucose meter with test strips and lancets, and a peak flow meter with mouthpieces</li>
                     <li>Peak flow: three blows, best kept, or "unable" if they're too breathless</li>
-                    <li>A 0.6 L sharps bin</li>
                     <li>Every step matters: no cover, no strip or no blood means no reading</li>
                 </ul>
             </div>
@@ -180,17 +178,67 @@
                 <img src="images/patient-second.jpg" alt="An elderly woman sitting forward on a sofa, breathless" loading="lazy">
                 <div class="card-content">
                     <div class="card-number">SCENARIOS</div>
-                    <h3>Two patients so far</h3>
-                    <p>Two breathless patients at home, each with their own voice, signs,
-                        breath sounds and observations. More on the way.</p>
+                    <h3>A library in progress</h3>
+                    <p>Around twenty draft scenarios covering common medical presentations.
+                        Most have their observations, signs and findings in place; the patients'
+                        stories and history answers are still being written. None is signed off yet.</p>
                 </div>
             </article>
         </div>
     </section>
 
-    <section class="section" id="session">
+    <section class="section" id="treatment">
         <div class="section-header">
             <span class="section-label">03</span>
+            <h2>TREATMENT · EARLY STAGE</h2>
+        </div>
+        <p class="lead">
+            Treatment is the newest part of the simulator and is still being built and tested.
+            It's done with the kit, by hand, in the order you'd do it for real.
+        </p>
+        <div class="card-grid">
+            <article class="card">
+                <img src="images/response-bag.jpg" alt="An open response bag on the bedroom floor with labelled pouches, the cannulation pouch open showing cannulas and syringes, beside an open drugs bag" loading="lazy">
+                <div class="card-content">
+                    <div class="card-number">THE BAGS</div>
+                    <h3>Brought in from the car</h3>
+                    <p>A response bag with labelled pouches (cannulation, adult and paediatric
+                        oxygen masks and airway, trauma), an oxygen cylinder, a drugs bag and a
+                        controlled-drugs pouch. Generic, unbranded kit.</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="images/cannulation.jpg" alt="A patient holding her arm out with a tourniquet on, an alcohol wipe in the learner's gloved hand, ECG electrodes on her chest" loading="lazy">
+                <div class="card-content">
+                    <div class="card-number">CANNULATION</div>
+                    <h3>Step by step</h3>
+                    <p>Ask for an arm, tourniquet, clean, cannula, dressing and flush. Older
+                        patients' veins need the tourniquet; larger cannulas need it too.</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="images/infusion.jpg" alt="A cannula dressed on the inside of the elbow with a giving set running to a bottle hung on the headboard, and a roller clamp labelled just dripping" loading="lazy">
+                <div class="card-content">
+                    <div class="card-number">MEDICINES AND FLUIDS</div>
+                    <h3>Drawn up and given</h3>
+                    <p>Draw up from an ampoule and give IV or IM, or by mouth or nebuliser.
+                        Fluids run through a giving set by gravity, set with the roller clamp,
+                        and someone has to watch the bag.</p>
+                </div>
+            </article>
+        </div>
+        <ul class="ticks" style="margin-top: 32px;">
+            <li>Oxygen: masks and nasal cannulas connected to the cylinder, with the flow set by you</li>
+            <li>No doses are shown in the simulator; that's deliberate</li>
+            <li>The patient's observations respond to helpful treatment. These responses are first drafts and are being clinically reviewed. Other medicines are recorded but don't change the patient yet</li>
+            <li>Single use: used kit goes in the sharps bin or the clinical waste bag before a fresh one is back in the bag</li>
+            <li>The debrief lists what was given, when, and how much fluid actually went in</li>
+        </ul>
+    </section>
+
+    <section class="section" id="session">
+        <div class="section-header">
+            <span class="section-label">04</span>
             <h2>HOW A SESSION WORKS</h2>
         </div>
         <p class="lead">
@@ -200,14 +248,15 @@
             <li>
                 <span class="step-n">1</span>
                 <h3>From the doorway</h3>
-                <p>Walk in and form a first impression: how the patient looks, how they're
-                    breathing, who else is in the room.</p>
+                <p>Arrive by car with the dispatch details, bring the kit in, and form a first
+                    impression: how the patient looks, how they're breathing, who else is in the room.</p>
             </li>
             <li>
                 <span class="step-n">2</span>
                 <h3>Assess and ask</h3>
                 <p>Kneel to the patient, look, listen and feel, take a history from the
-                    patient and family, and use the kit: stethoscope, monitor, ECG and obs.</p>
+                    patient and family, and use the kit: stethoscope, monitor, ECG and obs.
+                    Start treatment where it's needed.</p>
             </li>
             <li>
                 <span class="step-n">3</span>
@@ -226,7 +275,7 @@
 
     <section class="section" id="debrief">
         <div class="section-header">
-            <span class="section-label">04</span>
+            <span class="section-label">05</span>
             <h2>THE DEBRIEF</h2>
         </div>
         <div class="card-grid">
@@ -243,7 +292,7 @@
                     courses, so the debrief explains the clinical picture and leaves the
                     judgement to you and your educators. Referenced to JRCALC and NICE guidance.
                     It also tallies NEWS2 from the first set of observations and shows how it
-                    changed over the job.
+                    changed over the job, and lists the medicines and fluids given.
                 </p>
             </div>
         </div>
@@ -251,7 +300,7 @@
 
     <section class="section" id="educators">
         <div class="section-header">
-            <span class="section-label">05</span>
+            <span class="section-label">06</span>
             <h2>FOR EDUCATORS</h2>
         </div>
         <div class="edu-grid">
@@ -277,7 +326,7 @@
 
     <section class="section" id="principles">
         <div class="section-header">
-            <span class="section-label">06</span>
+            <span class="section-label">07</span>
             <h2>PRINCIPLES</h2>
         </div>
         <div class="principles">
@@ -309,7 +358,7 @@
 
     <section class="section" id="who">
         <div class="section-header">
-            <span class="section-label">07</span>
+            <span class="section-label">08</span>
             <h2>WHO IT'S FOR</h2>
         </div>
         <div class="audience-grid">
@@ -330,11 +379,12 @@
 
     <section class="section" id="contact">
         <div class="section-header">
-            <span class="section-label">08</span>
+            <span class="section-label">09</span>
             <h2>GET IN TOUCH</h2>
         </div>
         <p class="lead">
-            The simulator is in active development, with two scenarios and a full set of assessment kit working, and more on the way.
+            The simulator is in active development: the assessment kit works, treatment is at an
+            early stage, and a library of draft scenarios is being written and reviewed.
             If you're an educator, a service or a clinician interested in trying it or helping shape it,
             get in touch.
         </p>
